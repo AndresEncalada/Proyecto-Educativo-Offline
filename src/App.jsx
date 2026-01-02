@@ -46,7 +46,7 @@ export default function App() {
             description="Revisa el material del curso, entrega tareas y realiza examenes." 
             icon="📝" 
             color="border-orange-400"
-            href="http://TU_IP:PORT_MOODLE" 
+            href="http://136.113.106.122:PORT_MOODLE" 
           />
 
           <MenuCard 
@@ -54,7 +54,7 @@ export default function App() {
             description="Sube archivos y colabora con tus compañeros en la nube local." 
             icon="🌱" 
             color="border-yellow-400"
-            href="http://TU_IP:PORT_NEXTCLOUD"
+            href="http://136.113.106.122:7580"
           />
           
           <MenuCard 
@@ -62,7 +62,7 @@ export default function App() {
             description="Mira videos educativos y documentales." 
             icon="🎥" 
             color="border-purple-500"
-            href="http://TU_IP:PORT_JELLYFIN"
+            href="http://136.113.106.122:8097"
           />
 
           <MenuCard 
@@ -70,7 +70,7 @@ export default function App() {
             description="Explora la Wikipedia para realizar investigaciones." 
             icon="📚" 
             color="border-green-500"
-            href="http://TU_IP:PORT_KIWIX"
+            href="http://136.113.106.122:8080"
           />
 
         </div>
